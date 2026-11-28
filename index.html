@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#182940">
+  <meta name="description" content="The new homepage for dfarnoush.com is coming soon.">
+  <title>dfarnoush.com — Coming soon</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f9f5ec;
+      --line: #758598;
+      --night: #182940;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--night);
+      font-family: Georgia, 'Times New Roman', serif;
+    }
+    .page {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      grid-template-rows: auto 1fr;
+      padding: clamp(1.5rem, 5vw, 5rem);
+      background: radial-gradient(ellipse at 85% 62%, #324a63, transparent 56%);
+    }
+    header {
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--line);
+      font: 600 1rem/1.5 system-ui, sans-serif;
+      letter-spacing: .025em;
+    }
+    main {
+      position: relative;
+      isolation: isolate;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+      padding-block: clamp(5rem, 16vh, 12rem);
+    }
+    h1 {
+      margin: 0;
+      font-weight: normal;
+      font-size: clamp(4rem, 12vw, 12rem);
+      line-height: .94;
+      letter-spacing: -.06em;
+    }
+    h1 em { color: #dfc8a5; font-weight: normal; }
+    .ripples {
+      position: absolute;
+      z-index: -1;
+      width: min(65vw, 60rem);
+      aspect-ratio: 1;
+      right: -14%;
+      top: 50%;
+      transform: translateY(-50%) rotate(-22deg);
+      display: grid;
+      place-items: center;
+    }
+    .ripples i {
+      grid-area: 1 / 1;
+      width: var(--size);
+      height: 55%;
+      border: 1px solid #adc1cd55;
+      border-radius: 50%;
+    }
+    @media (max-width: 38rem) {
+      main { align-items: end; padding-bottom: 12vh; }
+      .ripples { width: 112vw; right: -42%; top: 26%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>dfarnoush.com</header>
+    <main>
+      <h1>Coming<br><em>soon.</em></h1>
+      <div class="ripples" aria-hidden="true">
+        <i style="--size:100%"></i><i style="--size:86%"></i>
+        <i style="--size:72%"></i><i style="--size:58%"></i>
+        <i style="--size:44%"></i><i style="--size:30%"></i>
+        <i style="--size:16%"></i>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
