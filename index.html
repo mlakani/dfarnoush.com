@@ -1,92 +1,26 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#182940">
-  <meta name="description" content="The new homepage for dfarnoush.com is coming soon.">
-  <title>dfarnoush.com — Coming soon</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --ink: #f9f5ec;
-      --line: #758598;
-      --night: #182940;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      color: var(--ink);
-      background: var(--night);
-      font-family: Georgia, 'Times New Roman', serif;
-    }
-    .page {
-      min-height: 100vh;
-      min-height: 100svh;
-      display: grid;
-      grid-template-rows: auto 1fr;
-      padding: clamp(1.5rem, 5vw, 5rem);
-      background: radial-gradient(ellipse at 85% 62%, #324a63, transparent 56%);
-    }
-    header {
-      padding-bottom: 1.25rem;
-      border-bottom: 1px solid var(--line);
-      font: 600 1rem/1.5 system-ui, sans-serif;
-      letter-spacing: .025em;
-    }
-    main {
-      position: relative;
-      isolation: isolate;
-      display: flex;
-      align-items: center;
-      overflow: hidden;
-      border-bottom: 1px solid var(--line);
-      padding-block: clamp(5rem, 16vh, 12rem);
-    }
-    h1 {
-      margin: 0;
-      font-weight: normal;
-      font-size: clamp(4rem, 12vw, 12rem);
-      line-height: .94;
-      letter-spacing: -.06em;
-    }
-    h1 em { color: #dfc8a5; font-weight: normal; }
-    .ripples {
-      position: absolute;
-      z-index: -1;
-      width: min(65vw, 60rem);
-      aspect-ratio: 1;
-      right: -14%;
-      top: 50%;
-      transform: translateY(-50%) rotate(-22deg);
-      display: grid;
-      place-items: center;
-    }
-    .ripples i {
-      grid-area: 1 / 1;
-      width: var(--size);
-      height: 55%;
-      border: 1px solid #adc1cd55;
-      border-radius: 50%;
-    }
-    @media (max-width: 38rem) {
-      main { align-items: end; padding-bottom: 12vh; }
-      .ripples { width: 112vw; right: -42%; top: 26%; }
-    }
-  </style>
-</head>
-<body>
-  <div class="page">
-    <header>dfarnoush.com</header>
-    <main>
-      <h1>Coming<br><em>soon.</em></h1>
-      <div class="ripples" aria-hidden="true">
-        <i style="--size:100%"></i><i style="--size:86%"></i>
-        <i style="--size:72%"></i><i style="--size:58%"></i>
-        <i style="--size:44%"></i><i style="--size:30%"></i>
-        <i style="--size:16%"></i>
-      </div>
-    </main>
-  </div>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>D. Farnoush | Recorded Live Performances</title>
+<meta name="description" content="D. Farnoush, recorded live performances and albums.">
+<link rel="stylesheet" href="style.css"></head>
+<body id="home"><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap top"><a href="#home" class="brand" aria-label="D. Farnoush home"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/d-far-still.webp"><img src="assets/d-far.webp" alt="" width="86" height="61"></picture><span>D. Farnoush</span></a>
+<nav aria-label="Main navigation"><a href="#home">Home</a><a href="#albums">Albums</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<main id="main"><section class="hero" aria-labelledby="artist">
+<div class="hero-art" aria-hidden="true"></div><div class="wrap hero-inner"><p class="eyebrow">The artist website</p><h1 id="artist">D. Farnoush</h1><p class="tagline">Recorded live performances</p><a class="button" href="#albums">Explore the live collection</a></div><p class="portrait-note">Portrait placeholder</p></section>
+<section class="wrap featured" id="albums" aria-labelledby="album-title">
+<div class="album-art"><img src="assets/album.webp" alt="" width="334" height="326"><span>Cover placeholder</span></div>
+<div class="album-info"><p class="eyebrow">Featured album</p><h2 id="album-title">Album title pending</h2><p class="recordings">Seven live recordings</p><p class="muted">The track names and audio will appear here when the recordings are ready to share.</p></div>
+<ol class="tracks" aria-label="Seven track placeholders">
+<li><span class="track-num" aria-hidden="true">01</span>Track 1</li>
+<li><span class="track-num" aria-hidden="true">02</span>Track 2</li>
+<li><span class="track-num" aria-hidden="true">03</span>Track 3</li>
+<li><span class="track-num" aria-hidden="true">04</span>Track 4</li>
+<li><span class="track-num" aria-hidden="true">05</span>Track 5</li>
+<li><span class="track-num" aria-hidden="true">06</span>Track 6</li>
+<li><span class="track-num" aria-hidden="true">07</span>Track 7</li></ol>
+</section>
+<div class="wrap lower"><section id="about"><p class="eyebrow">About</p><h2>Meet D. Farnoush</h2><p>This site brings together D. Farnoush’s recorded live performances. The artist’s biography and official portrait will be added here.</p></section>
+<section id="contact"><p class="eyebrow">Contact</p><h2>Get in touch</h2><p>Official contact and social links will appear here once confirmed.</p></section></div>
+</main><footer><div class="wrap"><span>D. Farnoush</span><span>Website preview</span></div></footer>
+</body></html>
