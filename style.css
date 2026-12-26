@@ -48,3 +48,7 @@ figure{margin:0}.brand span{font-size:1.05rem}nav a[aria-current=page]{color:var
 /* Hero portrait: preserve headroom at every viewport width. */
 .hero-art{background-size:auto 145%;background-position:right 8% top 1rem}
 @media(max-width:590px){.hero-art{background-size:auto 122%;background-position:center top .65rem}}
+
+/* Keep the English and Persian song titles on one line, with Persian on the right. */
+.bilingual-song{display:flex;flex-wrap:nowrap;align-items:baseline;justify-content:space-between;gap:clamp(.4rem,2vw,1.4rem);direction:ltr;width:100%}.bilingual-song>span{white-space:nowrap}.bilingual-song .song-fa{color:var(--ivory);font:inherit;letter-spacing:0;text-align:right}.available-songs{grid-column:1/-1;display:block;border-left:0;padding:0}.available-songs li{border-bottom:1px solid var(--line);border-top:1px solid var(--line);padding:.8rem 0}.available-songs .track-available{font-size:clamp(1rem,3.15vw,1.45rem)}.available-songs .track-available span{font-size:inherit}.music-video-feature h2.bilingual-song{font-size:clamp(1.15rem,4vw,3.5rem);letter-spacing:-.025em}.home-featured .bilingual-song{font-size:clamp(.95rem,2.5vw,1.35rem);max-width:29rem}
+@media(max-width:590px){.music-video-feature h2.bilingual-song{font-size:clamp(.98rem,4.3vw,1.6rem)}.home-featured .bilingual-song{font-size:clamp(.95rem,4vw,1.2rem)}}
